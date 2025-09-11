@@ -1,0 +1,12 @@
+# node_modules ignore karo
+node_modules/
+
+# Environment files ignore karo
+.env
+
+# Logs ignore karo
+*.log
+
+# System files ignore karo
+.DS_Store
+Thumbs.db
