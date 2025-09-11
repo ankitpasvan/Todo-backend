@@ -9,7 +9,6 @@ const dbconnect=()=>{
     .then(()=>{
         console.log("Db ka connection is succesfull");
     })
-
     .catch((error)=>{
         console.log("Error in db ka connection:");
         console.log(error);
